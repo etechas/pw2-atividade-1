@@ -1,1 +1,2 @@
-# pw2-atividade-1
+# Endry Frugis Souza Santos
+# Gabriel Ferrera De Oliveira
